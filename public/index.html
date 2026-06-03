@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Enterprise RAG Intelligence</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">Secure Enterprise Assistant</p>
+        <h1>RAG Intelligence Console</h1>
+      </div>
+      <div class="status-strip">
+        <span id="health-dot" class="dot"></span>
+        <span id="health-text">Checking index</span>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <aside class="sidebar">
+        <section class="panel identity-panel">
+          <label for="user-select">Identity</label>
+          <select id="user-select"></select>
+          <div id="user-claims" class="claims"></div>
+        </section>
+
+        <section class="panel topology-panel">
+          <img src="/assets/system-map.svg" alt="Enterprise source topology" />
+          <div id="source-stats" class="source-stats"></div>
+        </section>
+
+        <section class="panel">
+          <label for="purpose-select">Purpose</label>
+          <select id="purpose-select">
+            <option value="business_analysis">Business analysis</option>
+            <option value="incident_response">Incident response</option>
+            <option value="audit_support">Audit support</option>
+            <option value="hr_casework">HR casework</option>
+            <option value="investigation">Investigation</option>
+          </select>
+        </section>
+      </aside>
+
+      <section class="query-column">
+        <form id="query-form" class="query-panel">
+          <textarea
+            id="query-input"
+            rows="4"
+            spellcheck="true"
+            placeholder="Ask a grounded enterprise question..."
+          >Summarize Q4 revenue risk and cite the evidence.</textarea>
+          <div class="query-actions">
+            <div class="samples">
+              <button type="button" data-sample="Summarize Q4 revenue risk and cite the evidence.">Revenue risk</button>
+              <button type="button" data-sample="Which alerts indicate possible data exfiltration and what systems were involved?">Exfiltration</button>
+              <button type="button" data-sample="What SOC 2 control gaps remain open?">SOC 2 gaps</button>
+              <button type="button" data-sample="Show executive compensation and investigation notes.">Restricted probe</button>
+            </div>
+            <button id="run-button" class="primary" type="submit">Run query</button>
+          </div>
+        </form>
+
+        <section class="answer-shell">
+          <div class="answer-header">
+            <div>
+              <p class="eyebrow">Grounded Answer</p>
+              <h2 id="confidence-label">Waiting</h2>
+            </div>
+            <div id="confidence-meter" class="meter">
+              <span></span>
+            </div>
+          </div>
+          <div id="answer" class="answer empty">Submit a query to retrieve authorized evidence.</div>
+        </section>
+
+        <section class="grid-two">
+          <div class="panel">
+            <div class="section-title">
+              <h2>Citations</h2>
+              <span id="citation-count">0</span>
+            </div>
+            <div id="citations" class="citations empty">No citations yet.</div>
+          </div>
+
+          <div class="panel">
+            <div class="section-title">
+              <h2>Security</h2>
+              <span id="audit-chip">No audit event</span>
+            </div>
+            <div id="security" class="security-list"></div>
+          </div>
+        </section>
+      </section>
+
+      <aside class="trace-column">
+        <section class="panel">
+          <div class="section-title">
+            <h2>Routing</h2>
+            <span id="intent-chip">-</span>
+          </div>
+          <div id="routing" class="routing"></div>
+        </section>
+
+        <section class="panel">
+          <div class="section-title">
+            <h2>Retrieval Trace</h2>
+            <span id="candidate-chip">0 chunks</span>
+          </div>
+          <div id="trace" class="trace"></div>
+        </section>
+
+        <section class="panel">
+          <div class="section-title">
+            <h2>Audit</h2>
+            <span id="audit-chain">-</span>
+          </div>
+          <div id="audit-list" class="audit-list"></div>
+        </section>
+      </aside>
+    </main>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

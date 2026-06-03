@@ -1,0 +1,4 @@
+CREATE TABLE enterprise_systems (system_id TEXT, owner_dept TEXT, data_classification TEXT, business_criticality TEXT, rpo_hours INTEGER);
+INSERT INTO enterprise_systems (system_id, owner_dept, data_classification, business_criticality, rpo_hours) VALUES ('billing-export-api', 'Finance', 'confidential', 'tier-1', 4);
+INSERT INTO enterprise_systems (system_id, owner_dept, data_classification, business_criticality, rpo_hours) VALUES ('hr-compensation-vault', 'HR', 'restricted', 'tier-1', 8);
+INSERT INTO enterprise_systems (system_id, owner_dept, data_classification, business_criticality, rpo_hours) VALUES ('analytics-api', 'Engineering', 'confidential', 'tier-1', 2);

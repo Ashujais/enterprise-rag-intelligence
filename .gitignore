@@ -1,0 +1,5 @@
+node_modules/
+data/index/
+data/audit/
+.DS_Store
+*.log

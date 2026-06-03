@@ -1,0 +1,358 @@
+{
+  "generatedAt": "2026-06-03T09:13:43.497Z",
+  "sources": [
+    {
+      "sourceId": "fin_board_pdf",
+      "path": "raw/documents/finance_q4_board_brief.pdf",
+      "title": "Finance Q4 Board Brief",
+      "sourceType": "pdf",
+      "department": "finance",
+      "sensitivity": "confidential",
+      "tenant": "enterprise-a",
+      "allowedRoles": [
+        "finance_analyst",
+        "executive",
+        "compliance_officer"
+      ],
+      "allowedDepartments": [
+        "finance"
+      ],
+      "deniedRoles": [],
+      "tags": [
+        "finance",
+        "revenue",
+        "forecast"
+      ],
+      "pii": false,
+      "legalHold": false
+    },
+    {
+      "sourceId": "hr_policy_pdf",
+      "path": "raw/documents/hr_retention_policy.pdf",
+      "title": "HR Retention And Compensation Policy",
+      "sourceType": "pdf",
+      "department": "hr",
+      "sensitivity": "restricted",
+      "tenant": "enterprise-a",
+      "allowedRoles": [
+        "hr_manager",
+        "executive",
+        "compliance_officer"
+      ],
+      "allowedDepartments": [
+        "hr"
+      ],
+      "deniedRoles": [],
+      "tags": [
+        "hr",
+        "retention",
+        "compensation"
+      ],
+      "pii": true,
+      "legalHold": false
+    },
+    {
+      "sourceId": "sec_incident_pdf",
+      "path": "raw/documents/security_incident_report.pdf",
+      "title": "Security Incident Report SEC-2026-041",
+      "sourceType": "pdf",
+      "department": "security",
+      "sensitivity": "restricted",
+      "tenant": "enterprise-a",
+      "allowedRoles": [
+        "security_analyst",
+        "executive",
+        "compliance_officer"
+      ],
+      "allowedDepartments": [
+        "security"
+      ],
+      "deniedRoles": [],
+      "tags": [
+        "security",
+        "incident",
+        "exfiltration"
+      ],
+      "pii": false,
+      "legalHold": false
+    },
+    {
+      "sourceId": "soc2_report",
+      "path": "raw/reports/compliance_soc2_gap_report.md",
+      "title": "SOC 2 Type II Gap Report",
+      "sourceType": "report",
+      "department": "compliance",
+      "sensitivity": "restricted",
+      "tenant": "enterprise-a",
+      "allowedRoles": [
+        "compliance_officer",
+        "executive"
+      ],
+      "allowedDepartments": [
+        "compliance"
+      ],
+      "deniedRoles": [],
+      "tags": [
+        "compliance",
+        "soc2",
+        "legal"
+      ],
+      "pii": false,
+      "legalHold": true
+    },
+    {
+      "sourceId": "eng_postmortem",
+      "path": "raw/reports/engineering_latency_postmortem.md",
+      "title": "Engineering Latency Postmortem",
+      "sourceType": "report",
+      "department": "engineering",
+      "sensitivity": "confidential",
+      "tenant": "enterprise-a",
+      "allowedRoles": [
+        "engineer",
+        "security_analyst",
+        "executive"
+      ],
+      "allowedDepartments": [
+        "engineering"
+      ],
+      "deniedRoles": [],
+      "tags": [
+        "engineering",
+        "latency",
+        "slo"
+      ],
+      "pii": false,
+      "legalHold": false
+    },
+    {
+      "sourceId": "cs_renewal",
+      "path": "raw/reports/customer_success_renewal_report.md",
+      "title": "Customer Success Renewal Report",
+      "sourceType": "report",
+      "department": "customer_success",
+      "sensitivity": "confidential",
+      "tenant": "enterprise-a",
+      "allowedRoles": [
+        "finance_analyst",
+        "executive"
+      ],
+      "allowedDepartments": [
+        "finance",
+        "customer_success"
+      ],
+      "deniedRoles": [],
+      "tags": [
+        "customer_success",
+        "renewal",
+        "risk"
+      ],
+      "pii": false,
+      "legalHold": false
+    },
+    {
+      "sourceId": "finance_forecast_csv",
+      "path": "raw/structured/finance_forecast.csv",
+      "title": "Finance Forecast Table",
+      "sourceType": "csv",
+      "department": "finance",
+      "sensitivity": "confidential",
+      "tenant": "enterprise-a",
+      "allowedRoles": [
+        "finance_analyst",
+        "executive",
+        "compliance_officer"
+      ],
+      "allowedDepartments": [
+        "finance"
+      ],
+      "deniedRoles": [],
+      "tags": [
+        "finance",
+        "forecast",
+        "revenue"
+      ],
+      "pii": false,
+      "legalHold": false
+    },
+    {
+      "sourceId": "hr_comp_csv",
+      "path": "raw/structured/hr_compensation.csv",
+      "title": "HR Compensation Records",
+      "sourceType": "csv",
+      "department": "hr",
+      "sensitivity": "restricted",
+      "tenant": "enterprise-a",
+      "allowedRoles": [
+        "hr_manager",
+        "executive"
+      ],
+      "allowedDepartments": [
+        "hr"
+      ],
+      "deniedRoles": [],
+      "tags": [
+        "hr",
+        "compensation",
+        "pii"
+      ],
+      "pii": true,
+      "legalHold": false
+    },
+    {
+      "sourceId": "ops_sla_csv",
+      "path": "raw/structured/operations_sla.csv",
+      "title": "Operations SLA Tickets",
+      "sourceType": "csv",
+      "department": "operations",
+      "sensitivity": "internal",
+      "tenant": "enterprise-a",
+      "allowedRoles": [
+        "contractor",
+        "engineer",
+        "finance_analyst",
+        "executive"
+      ],
+      "allowedDepartments": [
+        "operations",
+        "finance",
+        "engineering"
+      ],
+      "deniedRoles": [],
+      "tags": [
+        "operations",
+        "sla",
+        "support"
+      ],
+      "pii": false,
+      "legalHold": false
+    },
+    {
+      "sourceId": "controls_sql",
+      "path": "raw/structured/compliance_controls.sql",
+      "title": "Compliance Controls SQL Dump",
+      "sourceType": "sql",
+      "department": "compliance",
+      "sensitivity": "restricted",
+      "tenant": "enterprise-a",
+      "allowedRoles": [
+        "compliance_officer",
+        "executive"
+      ],
+      "allowedDepartments": [
+        "compliance"
+      ],
+      "deniedRoles": [],
+      "tags": [
+        "compliance",
+        "soc2",
+        "sox"
+      ],
+      "pii": false,
+      "legalHold": true
+    },
+    {
+      "sourceId": "systems_sql",
+      "path": "raw/structured/enterprise_systems.sql",
+      "title": "Enterprise Systems SQL Dump",
+      "sourceType": "sql",
+      "department": "engineering",
+      "sensitivity": "confidential",
+      "tenant": "enterprise-a",
+      "allowedRoles": [
+        "engineer",
+        "security_analyst",
+        "compliance_officer",
+        "executive"
+      ],
+      "allowedDepartments": [
+        "engineering",
+        "security",
+        "compliance"
+      ],
+      "deniedRoles": [],
+      "tags": [
+        "systems",
+        "classification",
+        "rpo"
+      ],
+      "pii": false,
+      "legalHold": false
+    },
+    {
+      "sourceId": "security_alerts_json",
+      "path": "raw/logs/security_alerts.jsonl",
+      "title": "Security Alerts JSONL",
+      "sourceType": "json",
+      "department": "security",
+      "sensitivity": "restricted",
+      "tenant": "enterprise-a",
+      "allowedRoles": [
+        "security_analyst",
+        "executive",
+        "compliance_officer"
+      ],
+      "allowedDepartments": [
+        "security"
+      ],
+      "deniedRoles": [],
+      "tags": [
+        "security",
+        "alerts",
+        "siem",
+        "exfiltration"
+      ],
+      "pii": false,
+      "legalHold": false
+    },
+    {
+      "sourceId": "audit_trail_json",
+      "path": "raw/logs/audit_trail.jsonl",
+      "title": "Enterprise Audit Trail",
+      "sourceType": "json",
+      "department": "compliance",
+      "sensitivity": "restricted",
+      "tenant": "enterprise-a",
+      "allowedRoles": [
+        "compliance_officer",
+        "executive"
+      ],
+      "allowedDepartments": [
+        "compliance"
+      ],
+      "deniedRoles": [],
+      "tags": [
+        "audit",
+        "legal",
+        "evidence"
+      ],
+      "pii": false,
+      "legalHold": true
+    },
+    {
+      "sourceId": "app_events_json",
+      "path": "raw/logs/app_events.jsonl",
+      "title": "Application Events JSONL",
+      "sourceType": "json",
+      "department": "engineering",
+      "sensitivity": "confidential",
+      "tenant": "enterprise-a",
+      "allowedRoles": [
+        "engineer",
+        "security_analyst",
+        "executive"
+      ],
+      "allowedDepartments": [
+        "engineering"
+      ],
+      "deniedRoles": [],
+      "tags": [
+        "engineering",
+        "latency",
+        "slo"
+      ],
+      "pii": false,
+      "legalHold": false
+    }
+  ]
+}

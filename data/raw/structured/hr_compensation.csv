@@ -1,0 +1,4 @@
+employee_id,department,level,salary_band,retention_risk,manager_email,ssn
+emp-104,Engineering,E5,restricted-band-4,high,marina.lead@example.com,111-22-3333
+emp-207,Security,E4,restricted-band-3,medium,sec.manager@example.com,222-33-4444
+emp-315,Finance,F4,restricted-band-3,low,finance.manager@example.com,333-44-5555

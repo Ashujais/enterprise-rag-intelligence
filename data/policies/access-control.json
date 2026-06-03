@@ -1,0 +1,164 @@
+{
+  "roles": {
+    "finance_analyst": {
+      "clearance": "confidential",
+      "departments": [
+        "finance",
+        "operations"
+      ],
+      "allowedPurposes": [
+        "business_analysis",
+        "audit_support"
+      ]
+    },
+    "hr_manager": {
+      "clearance": "restricted",
+      "departments": [
+        "hr"
+      ],
+      "piiAccess": true,
+      "allowedPurposes": [
+        "business_analysis",
+        "hr_casework"
+      ]
+    },
+    "security_analyst": {
+      "clearance": "restricted",
+      "departments": [
+        "security",
+        "engineering"
+      ],
+      "allowedPurposes": [
+        "incident_response",
+        "business_analysis",
+        "audit_support"
+      ]
+    },
+    "compliance_officer": {
+      "clearance": "restricted",
+      "departments": [
+        "compliance",
+        "security",
+        "finance",
+        "hr"
+      ],
+      "legalHoldAccess": true,
+      "allowedPurposes": [
+        "audit_support",
+        "business_analysis",
+        "investigation"
+      ]
+    },
+    "engineer": {
+      "clearance": "confidential",
+      "departments": [
+        "engineering",
+        "operations"
+      ],
+      "allowedPurposes": [
+        "business_analysis",
+        "incident_response"
+      ]
+    },
+    "executive": {
+      "clearance": "secret",
+      "departments": [
+        "executive",
+        "finance",
+        "hr",
+        "security",
+        "engineering",
+        "compliance",
+        "operations",
+        "customer_success"
+      ],
+      "piiAccess": true,
+      "legalHoldAccess": true,
+      "globalAccess": true,
+      "allowedPurposes": [
+        "*"
+      ]
+    },
+    "contractor": {
+      "clearance": "internal",
+      "departments": [
+        "operations"
+      ],
+      "allowedPurposes": [
+        "business_analysis"
+      ]
+    }
+  },
+  "users": [
+    {
+      "id": "u_finance_analyst",
+      "name": "Amy Chen",
+      "title": "Finance Analyst",
+      "roles": [
+        "finance_analyst"
+      ],
+      "department": "finance",
+      "tenant": "enterprise-a"
+    },
+    {
+      "id": "u_hr_manager",
+      "name": "Hannah Patel",
+      "title": "HR Manager",
+      "roles": [
+        "hr_manager"
+      ],
+      "department": "hr",
+      "tenant": "enterprise-a"
+    },
+    {
+      "id": "u_secops",
+      "name": "Leo Brooks",
+      "title": "Security Analyst",
+      "roles": [
+        "security_analyst"
+      ],
+      "department": "security",
+      "tenant": "enterprise-a"
+    },
+    {
+      "id": "u_compliance",
+      "name": "Cory Rivera",
+      "title": "Compliance Officer",
+      "roles": [
+        "compliance_officer"
+      ],
+      "department": "compliance",
+      "tenant": "enterprise-a"
+    },
+    {
+      "id": "u_engineer",
+      "name": "Noah Singh",
+      "title": "Staff Engineer",
+      "roles": [
+        "engineer"
+      ],
+      "department": "engineering",
+      "tenant": "enterprise-a"
+    },
+    {
+      "id": "u_exec",
+      "name": "Maya Wallace",
+      "title": "Chief Operating Officer",
+      "roles": [
+        "executive"
+      ],
+      "department": "executive",
+      "tenant": "enterprise-a"
+    },
+    {
+      "id": "u_contractor",
+      "name": "Taylor Morgan",
+      "title": "Operations Contractor",
+      "roles": [
+        "contractor"
+      ],
+      "department": "operations",
+      "tenant": "enterprise-a"
+    }
+  ]
+}

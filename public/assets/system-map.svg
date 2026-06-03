@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="360" viewBox="0 0 540 360" role="img" aria-labelledby="title desc">
+  <title id="title">Enterprise RAG source topology</title>
+  <desc id="desc">Documents, structured data, logs, and policies flow through retrieval and RBAC controls.</desc>
+  <rect width="540" height="360" fill="#fbfcfc"/>
+  <g fill="none" stroke="#d8e0e2" stroke-width="2">
+    <path d="M145 88 C218 74 247 118 286 147"/>
+    <path d="M145 154 C208 154 235 158 286 168"/>
+    <path d="M145 224 C216 230 248 206 286 187"/>
+    <path d="M386 178 C426 178 445 178 477 178"/>
+  </g>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif" letter-spacing="0">
+    <g>
+      <rect x="30" y="54" width="115" height="62" rx="8" fill="#eef2f3" stroke="#c8d3d6"/>
+      <text x="47" y="82" fill="#1d2528" font-size="16" font-weight="700">PDFs</text>
+      <text x="47" y="102" fill="#627075" font-size="12">Policies · Briefs</text>
+    </g>
+    <g>
+      <rect x="30" y="124" width="115" height="62" rx="8" fill="#eef2f3" stroke="#c8d3d6"/>
+      <text x="47" y="152" fill="#1d2528" font-size="16" font-weight="700">SQL / CSV</text>
+      <text x="47" y="172" fill="#627075" font-size="12">Rows · Records</text>
+    </g>
+    <g>
+      <rect x="30" y="194" width="115" height="62" rx="8" fill="#eef2f3" stroke="#c8d3d6"/>
+      <text x="47" y="222" fill="#1d2528" font-size="16" font-weight="700">JSON Logs</text>
+      <text x="47" y="242" fill="#627075" font-size="12">Alerts · Audit</text>
+    </g>
+    <g>
+      <rect x="286" y="126" width="100" height="88" rx="8" fill="#e7f3f1" stroke="#8bc2bb"/>
+      <text x="310" y="157" fill="#147c72" font-size="16" font-weight="700">Hybrid</text>
+      <text x="309" y="177" fill="#147c72" font-size="16" font-weight="700">Retrieval</text>
+      <text x="306" y="198" fill="#48676a" font-size="12">BM25 + vectors</text>
+    </g>
+    <g>
+      <rect x="462" y="136" width="76" height="56" rx="8" fill="#fff4e4" stroke="#dfb46f"/>
+      <text x="480" y="161" fill="#a46614" font-size="15" font-weight="700">RBAC</text>
+      <text x="476" y="181" fill="#7d5e32" font-size="12">ABAC</text>
+    </g>
+    <g>
+      <rect x="182" y="278" width="176" height="42" rx="8" fill="#f8eeee" stroke="#d6a0a5"/>
+      <text x="207" y="304" fill="#a3323b" font-size="14" font-weight="700">Prompt-injection scan</text>
+    </g>
+    <g>
+      <path d="M336 214 C332 250 311 267 270 278" stroke="#d8e0e2" stroke-width="2" fill="none"/>
+      <path d="M500 192 C493 253 420 300 358 300" stroke="#d8e0e2" stroke-width="2" fill="none"/>
+    </g>
+  </g>
+</svg>

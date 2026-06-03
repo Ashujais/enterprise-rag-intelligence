@@ -1,0 +1,2 @@
+{"event_id":"app-3001","timestamp":"2026-05-18T10:02:12Z","service":"analytics-api","metric":"p95_latency_ms","value":612,"message":"SLO breach after rel-9.18 deployment"}
+{"event_id":"app-3002","timestamp":"2026-05-18T10:48:31Z","service":"analytics-api","metric":"p95_latency_ms","value":188,"message":"covering index mitigation restored latency"}

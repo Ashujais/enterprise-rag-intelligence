@@ -1,0 +1,5 @@
+id,quarter,product_line,arr_usd,margin_pct,risk,owner
+fin-001,Q4,Analytics,34200000,61,cloud overage threatens margin,Finance Planning
+fin-002,Q4,Billing Export,18100000,68,EMEA invoice timing slip of 3400000 USD,Collections
+fin-003,Q4,Security Suite,12900000,72,renewal dependent on SOC2 remediation,Revenue Ops
+fin-004,Q4,Platform,17000000,74,stable forecast with low churn exposure,Finance Planning

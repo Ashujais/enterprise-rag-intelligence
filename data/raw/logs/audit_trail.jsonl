@@ -1,0 +1,2 @@
+{"event_id":"aud-9001","timestamp":"2026-05-20T14:12:00Z","actor":"compliance.bot","action":"evidence_collected","resource":"CC7.2 SIEM correlation package","result":"success"}
+{"event_id":"aud-9002","timestamp":"2026-05-22T09:30:00Z","actor":"hr.ops","action":"legal_hold_applied","resource":"hr compensation records","result":"restricted"}

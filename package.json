@@ -1,0 +1,26 @@
+{
+  "name": "enterprise-rag-intelligence",
+  "version": "1.0.0",
+  "description": "Secure, context-aware enterprise RAG system with RBAC, multi-source retrieval, explainability, and synthetic data generation.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "seed": "node scripts/seed.js",
+    "index": "node src/cli.js index",
+    "query": "node src/cli.js query",
+    "serve": "node src/server.js",
+    "demo": "node src/cli.js demo",
+    "test": "node --test test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "rag",
+    "rbac",
+    "enterprise-search",
+    "secure-ai",
+    "retrieval-augmented-generation"
+  ],
+  "license": "MIT"
+}

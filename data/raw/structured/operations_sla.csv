@@ -1,0 +1,4 @@
+ticket_id,account,region,severity,age_days,status,owner
+ops-771,Acme North,EMEA,Sev2,12,open,Support Ops
+ops-772,Globex Manufacturing,NA,Sev3,4,monitoring,Support Ops
+ops-773,Initech Finance,APAC,Sev2,9,open,Customer Success

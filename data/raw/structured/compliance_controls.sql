@@ -1,0 +1,4 @@
+CREATE TABLE compliance_controls (control_id TEXT, framework TEXT, status TEXT, owner_dept TEXT, gap TEXT, due_date TEXT);
+INSERT INTO compliance_controls (control_id, framework, status, owner_dept, gap, due_date) VALUES ('CC6.1', 'SOC2', 'partial', 'Security', 'privileged access review evidence is manual for billing export API', '2026-06-30');
+INSERT INTO compliance_controls (control_id, framework, status, owner_dept, gap, due_date) VALUES ('CC7.2', 'SOC2', 'effective', 'Security', 'SIEM correlation evidence retained for alert investigations', '2026-05-31');
+INSERT INTO compliance_controls (control_id, framework, status, owner_dept, gap, due_date) VALUES ('SOX-ITGC-12', 'SOX', 'partial', 'Finance', 'change approval screenshots missing for revenue export job', '2026-07-15');
